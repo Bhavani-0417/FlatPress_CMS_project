@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 2rem;
+    max-width: 800px;
+    margin: auto;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+h1, h2 {
+    color: #222;
+}
+
+.post {
+    margin-bottom: 2rem;
+}
+
+a {
+    color: #007BFF;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+textarea, input, button {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+}
